@@ -31,6 +31,8 @@ simulator within an academic group project.
 Mathematical modelling, R implementation, experimental
 design and statistical analysis of housing policies.
 
+[View source code, methodology and reproducible results](https://github.com/javieragarrod/housing-market-simulation)
+
 **Tools:** R, Monte Carlo simulation.
 
 ## Academic and professional background
